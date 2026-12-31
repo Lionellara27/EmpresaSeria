@@ -22,6 +22,7 @@ window.TEXTOS = {
         'pie.derechos': '© 2026 Aura Academy. All rights reserved.',
         'pie.contacto': 'Contact:',
         'pie.sede': "Headquarters: The Bird's Gym",
+        'pie.desarrollo': 'Design and development by',
         'pie.parodia': 'This is a parody site: the academy, services, prices and students are all made up.',
 
         'index.titulo': 'Home | Aura Academy',
@@ -223,6 +224,7 @@ window.TEXTOS = {
         'pie.derechos': '© 2026 Академия Ауры. Все права защищены.',
         'pie.contacto': 'Контакты:',
         'pie.sede': 'Штаб-квартира: качалка Птица',
+        'pie.desarrollo': 'Дизайн и разработка:',
         'pie.parodia': 'Это сайт-пародия: академия, услуги, цены и ученики выдуманы.',
 
         'index.titulo': 'Главная | Академия Ауры',
