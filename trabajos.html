@@ -3,171 +3,197 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Casos de éxito y alumnos farmeados en la Academia de Aura">
-    <title>Casos de Éxito | Academia de Aura</title>
-    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <meta name="description" content="Casos de éxito y alumnos farmeados en la Academia de Aura" data-i18n-attr="content:trabajos.descripcion">
+    <title data-i18n="trabajos.titulo">Casos de Éxito | Academia de Aura</title>
+    <link rel="icon" href="img/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/idiomas.css">
 </head>
 <body>
 
-    <!-- Cabecera -->
+    <!-- Cabecera y navegación -->
     <header>
-        <div id="logo-container">
-            <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 15px;">
-                <img src="img/logo.jpg" alt="Logo Pájaro Mamado" width="60" style="border-radius: 50%;">
-                <h1 style="color: inherit; margin: 0;">Academia de Aura</h1>
-            </a>
-        </div>
-        <nav>
+        <a href="index.html" class="marca">
+            <img src="img/logo.jpg" alt="" width="55" height="55">
+            <h1 data-i18n="marca">Academia de Aura</h1>
+        </a>
+        <nav id="menu" aria-label="Menú" data-i18n-attr="aria-label:menu">
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="equipo.html">Staff</a></li>
-                <li><a href="servicios.html">Servicios</a></li>
-                <li><a href="trabajos.html">Casos de Éxito</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="index.html" data-i18n="nav.inicio">Home</a></li>
+                <li><a href="equipo.html" data-i18n="nav.staff">Staff</a></li>
+                <li><a href="servicios.html" data-i18n="nav.servicios">Servicios</a></li>
+                <li><a href="trabajos.html" aria-current="page" data-i18n="nav.casos">Casos de Éxito</a></li>
+                <li><a href="contacto.html" data-i18n="nav.contacto">Contacto</a></li>
             </ul>
         </nav>
+        <div data-idiomas></div>
+        <button type="button" class="btn-menu" aria-label="Menú" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:menu">
+            <span></span><span></span><span></span>
+        </button>
     </header>
 
-    <!-- Sección principal de Trabajos (5 casos exigidos) -->
-    <section id="portfolio-alumnos" style="margin-top: 100px;">
-        <h2>Base de Datos: Alumnos Farmeados</h2>
-        <p style="margin-bottom: 60px;">El antes y después de quienes confiaron en el método.</p>
-        
-        <!-- Fila 1: Texto | Imagen -->
+    <main>
+    <section id="portfolio-alumnos">
+        <h2 data-i18n="tr.t">Base de Datos: Alumnos Farmeados</h2>
+        <p class="bajada-servicios" data-i18n="tr.p">El antes y después de quienes confiaron en el método.</p>
+
         <div class="caso-fila">
-            <div class="caso-mitad">
-                <article class="ficha-alumno">
-                    <h3>CASO #004: Matías "NPC" López</h3>
-                    <div class="antes-despues">
-                        <p><strong>Antes:</strong> Entraba a una sala y nadie lo notaba.</p>
-                        <p><strong>Después:</strong> Entra y automáticamente suena música épica.</p>
-                    </div>
-                    <div class="stats">
-                        <label>Aura</label>
-                        <meter min="0" max="100" value="82" high="80"></meter> <span>82%</span>
-                    </div>
-                    <p class="estado"><strong>ESTADO:</strong> MODO DIOS</p>
-                </article>
-            </div>
-            <div class="caso-mitad caso-imagen">
-                <img src="img/casomatias.png" alt="Transformación de Matías">
+            <article class="caso-mitad ficha-alumno">
+                <h3><span data-i18n="caso">CASO</span> #004: <span data-i18n="c1.n">Matías "NPC" López</span></h3>
+                <div class="antes-despues">
+                    <p><strong data-i18n="antes">Antes:</strong> <span data-i18n="c1.a">Entraba a una sala y nadie lo notaba.</span></p>
+                    <p><strong data-i18n="despues">Después:</strong> <span data-i18n="c1.d">Entra y automáticamente suena música épica.</span></p>
+                </div>
+                <div class="stats">
+                    <label for="aura-matias" data-i18n="aura">Aura</label>
+                    <meter id="aura-matias" min="0" max="100" value="82"></meter> <span>82%</span>
+                </div>
+                <p class="estado"><strong data-i18n="estado">ESTADO:</strong> <span data-i18n="c1.e">MODO DIOS</span></p>
+            </article>
+            <div class="caso-mitad caso-fotos">
+                <figure>
+                    <img src="img/casos/matias-antes.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.antes">ANTES</figcaption>
+                </figure>
+                <figure class="ahora">
+                    <img src="img/casos/matias-ahora.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.ahora">AHORA</figcaption>
+                </figure>
             </div>
         </div>
 
-        <!-- Fila 2: Imagen | Texto (Gracias a la clase 'reversa') -->
         <div class="caso-fila reversa">
-            <div class="caso-mitad">
-                <article class="ficha-alumno imposible">
-                    <h3>CASO #999: Agustín "Sin Aura" Gómez</h3>
-                    <div class="antes-despues">
-                        <p><strong>Antes:</strong> Pedía permiso para mandar un sticker.</p>
-                        <p><strong>Después:</strong> El grupo le pide permiso a él para existir.</p>
-                    </div>
-                    <div class="stats">
-                        <label>Aura Actual</label>
-                        <meter min="0" max="100" value="100" high="90"></meter> <span>ERROR: OVER 9000</span>
-                    </div>
-                    <p class="estado error"><strong>ESTADO:</strong> PELIGRO DE COLAPSO</p>
-                </article>
-            </div>
-            <div class="caso-mitad caso-imagen">
-                <img src="img/casoagustin.png" alt="Transformación de Agustín">
+            <article class="caso-mitad ficha-alumno imposible">
+                <h3><span data-i18n="caso">CASO</span> #999: <span data-i18n="c2.n">Agustín "Sin Aura" Gómez</span></h3>
+                <div class="antes-despues">
+                    <p><strong data-i18n="antes">Antes:</strong> <span data-i18n="c2.a">Pedía permiso para mandar un sticker.</span></p>
+                    <p><strong data-i18n="despues">Después:</strong> <span data-i18n="c2.d">El grupo le pide permiso a él para existir.</span></p>
+                </div>
+                <div class="stats">
+                    <label for="aura-agustin" data-i18n="aura">Aura</label>
+                    <meter id="aura-agustin" min="0" max="100" value="100"></meter> <span>ERROR: OVER 9000</span>
+                </div>
+                <p class="estado error"><strong data-i18n="estado">ESTADO:</strong> <span data-i18n="c2.e">PELIGRO DE COLAPSO</span></p>
+            </article>
+            <div class="caso-mitad caso-fotos">
+                <figure>
+                    <img src="img/casos/agustin-antes.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.antes">ANTES</figcaption>
+                </figure>
+                <figure class="ahora">
+                    <img src="img/casos/agustin-ahora.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.ahora">AHORA</figcaption>
+                </figure>
             </div>
         </div>
 
-        <!-- Fila 3: Texto | Imagen -->
         <div class="caso-fila">
-            <div class="caso-mitad">
-                <article class="ficha-alumno">
-                    <h3>CASO #012: Brian "Visto" Rodríguez</h3>
-                    <div class="antes-despues">
-                        <p><strong>Antes:</strong> Lo dejaban en visto hasta en el grupo de la familia.</p>
-                        <p><strong>Después:</strong> Sus mensajes se responden con prioridad.</p>
-                    </div>
-                    <div class="stats">
-                        <label>Aura</label>
-                        <meter min="0" max="100" value="85" high="80"></meter> <span>85%</span>
-                    </div>
-                    <p class="estado"><strong>ESTADO:</strong> FARMEANDO</p>
-                </article>
-            </div>
-            <div class="caso-mitad caso-imagen">
-                <img src="img/casobrian.png" alt="Transformación de Brian">
+            <article class="caso-mitad ficha-alumno">
+                <h3><span data-i18n="caso">CASO</span> #012: <span data-i18n="c3.n">Brian "Visto" Rodríguez</span></h3>
+                <div class="antes-despues">
+                    <p><strong data-i18n="antes">Antes:</strong> <span data-i18n="c3.a">Lo dejaban en visto hasta en el grupo de la familia.</span></p>
+                    <p><strong data-i18n="despues">Después:</strong> <span data-i18n="c3.d">Sus mensajes se responden con prioridad.</span></p>
+                </div>
+                <div class="stats">
+                    <label for="aura-brian" data-i18n="aura">Aura</label>
+                    <meter id="aura-brian" min="0" max="100" value="85"></meter> <span>85%</span>
+                </div>
+                <p class="estado"><strong data-i18n="estado">ESTADO:</strong> <span data-i18n="c3.e">FARMEANDO</span></p>
+            </article>
+            <div class="caso-mitad caso-fotos">
+                <figure>
+                    <img src="img/casos/brian-antes.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.antes">ANTES</figcaption>
+                </figure>
+                <figure class="ahora">
+                    <img src="img/casos/brian-ahora.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.ahora">AHORA</figcaption>
+                </figure>
             </div>
         </div>
 
-        <!-- Fila 4: Imagen | Texto -->
         <div class="caso-fila reversa">
-            <div class="caso-mitad">
-                <article class="ficha-alumno">
-                    <h3>CASO #045: Ezequiel "Modo Avión" Díaz</h3>
-                    <div class="antes-despues">
-                        <p><strong>Antes:</strong> Desactivaba el wifi para evitar interacciones.</p>
-                        <p><strong>Después:</strong> Es el alma de la fiesta y domina el networking.</p>
-                    </div>
-                    <div class="stats">
-                        <label>Aura</label>
-                        <meter min="0" max="100" value="92" high="90"></meter> <span>92%</span>
-                    </div>
-                    <p class="estado"><strong>ESTADO:</strong> CHAD ABSOLUTO</p>
-                </article>
-            </div>
-            <div class="caso-mitad caso-imagen">
-                <img src="img/casoezequiel.png" alt="Transformación de Ezequiel">
-            </div>
-        </div>
-        
-        <!-- Fila 5: Texto | Imagen -->
-        <div class="caso-fila">
-            <div class="caso-mitad">
-                <article class="ficha-alumno">
-                    <h3>CASO #077: El "Que vino por error"</h3>
-                    <div class="antes-despues">
-                        <p><strong>Antes:</strong> Se equivocó de link de Zoom.</p>
-                        <p><strong>Después:</strong> Ahora es el CEO de su propia vida.</p>
-                    </div>
-                    <div class="stats">
-                        <label>Aura</label>
-                        <meter min="0" max="100" value="95" high="90"></meter> <span>95%</span>
-                    </div>
-                    <p class="estado"><strong>ESTADO:</strong> MODO DIOS</p>
-                </article>
-            </div>
-            <div class="caso-mitad caso-imagen">
-                <img src="img/casoelque.png" alt="Transformación por error">
+            <article class="caso-mitad ficha-alumno">
+                <h3><span data-i18n="caso">CASO</span> #045: <span data-i18n="c4.n">Ezequiel "Modo Avión" Díaz</span></h3>
+                <div class="antes-despues">
+                    <p><strong data-i18n="antes">Antes:</strong> <span data-i18n="c4.a">Desactivaba el wifi para evitar interacciones.</span></p>
+                    <p><strong data-i18n="despues">Después:</strong> <span data-i18n="c4.d">Es el alma de la fiesta y domina el networking.</span></p>
+                </div>
+                <div class="stats">
+                    <label for="aura-ezequiel" data-i18n="aura">Aura</label>
+                    <meter id="aura-ezequiel" min="0" max="100" value="92"></meter> <span>92%</span>
+                </div>
+                <p class="estado"><strong data-i18n="estado">ESTADO:</strong> <span data-i18n="c4.e">CHAD ABSOLUTO</span></p>
+            </article>
+            <div class="caso-mitad caso-fotos">
+                <figure>
+                    <img src="img/casos/ezequiel-antes.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.antes">ANTES</figcaption>
+                </figure>
+                <figure class="ahora">
+                    <img src="img/casos/ezequiel-ahora.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.ahora">AHORA</figcaption>
+                </figure>
             </div>
         </div>
 
+        <div class="caso-fila">
+            <article class="caso-mitad ficha-alumno">
+                <h3><span data-i18n="caso">CASO</span> #077: <span data-i18n="c5.n">El "Que vino por error"</span></h3>
+                <div class="antes-despues">
+                    <p><strong data-i18n="antes">Antes:</strong> <span data-i18n="c5.a">Se equivocó de link de Zoom.</span></p>
+                    <p><strong data-i18n="despues">Después:</strong> <span data-i18n="c5.d">Ahora es el CEO de su propia vida.</span></p>
+                </div>
+                <div class="stats">
+                    <label for="aura-error" data-i18n="aura">Aura</label>
+                    <meter id="aura-error" min="0" max="100" value="95"></meter> <span>95%</span>
+                </div>
+                <p class="estado"><strong data-i18n="estado">ESTADO:</strong> <span data-i18n="c5.e">MODO DIOS</span></p>
+            </article>
+            <div class="caso-mitad caso-fotos">
+                <figure>
+                    <img src="img/casos/error-antes.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.antes">ANTES</figcaption>
+                </figure>
+                <figure class="ahora">
+                    <img src="img/casos/error-ahora.webp" alt="" width="400" height="600" loading="lazy">
+                    <figcaption data-i18n="foto.ahora">AHORA</figcaption>
+                </figure>
+            </div>
+        </div>
     </section>
 
-    <!-- SECCIÓN DE VIDEOS: Archivos Clasificados -->
-    <section id="archivos-video" style="margin-top: 50px; margin-bottom: 80px;">
-        <h2>Archivos Clasificados</h2>
-        <p class="bajada-servicios" style="color: #ccc; margin-bottom: 30px;">Material audiovisual de nuestros alumnos en pleno farmeo de aura.</p>
+    <section id="archivos-video">
+        <h2 data-i18n="vi.t">Archivos Clasificados</h2>
+        <p class="bajada-servicios" data-i18n="vi.p">Material audiovisual de nuestros alumnos en pleno farmeo de aura.</p>
 
-        <!-- Video 1 -->
         <article class="video-card">
-            <h3>⚔️ Análisis de Combate: Batallas de Aura</h3>
-            <p>Casos de estudio de enfrentamientos reales. Observá la técnica, el contacto visual y la postura de los participantes.</p>
+            <h3>⚔️ <span data-i18n="v1.t">Análisis de Combate: Batallas de Aura</span></h3>
+            <p data-i18n="v1.p">Casos de estudio de enfrentamientos reales. Observá la técnica, el contacto visual y la postura de los participantes.</p>
             <div class="video-wrapper">
-                <iframe width="1059" height="595" src="https://www.youtube.com/embed/Sp-lDRyiQlQ" title="Compilación Batallas de Farmear Aura" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/Sp-lDRyiQlQ" title="Análisis de Combate: Batallas de Aura" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen data-i18n-attr="title:v1.t"></iframe>
             </div>
         </article>
 
-        <!-- Video 2 -->
         <article class="video-card campeon">
-            <h3>🏆 Caso de Éxito Supremo: El Primer Campeón</h3>
-            <p>Compró nuestro paquete "Sigma Strategy" y hoy es el indiscutido campeón argentino de farmear aura. Escuchá sus secretos.</p>
+            <h3>🏆 <span data-i18n="v2.t">Caso de Éxito Supremo: El Primer Campeón</span></h3>
+            <p data-i18n="v2.p">El indiscutido campeón argentino de farmear aura. Escuchá sus secretos y tomá apuntes.</p>
             <div class="video-wrapper">
-                <iframe src="https://www.youtube.com/embed/a32oAJq21l0" title="Primer campeón argentino de farmear aura" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/a32oAJq21l0" title="Caso de Éxito Supremo: El Primer Campeón" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen data-i18n-attr="title:v2.t"></iframe>
             </div>
         </article>
     </section>
-    
+    </main>
+
+    <!-- Pie de página -->
     <footer>
-        <p>&copy; 2026 Academia de Aura. Todos los derechos reservados.</p>
-        <p>Contacto: farmear@aura.com | Tel: +54 9 11 1234-5678</p>
+        <p data-i18n="pie.derechos">© 2026 Academia de Aura. Todos los derechos reservados.</p>
+        <p><span data-i18n="pie.contacto">Contacto:</span> farmear@academiadeaura.example | <span data-i18n="pie.sede">Sede central: Gimnasio del Pájaro</span></p>
+        <p class="aviso-parodia" data-i18n="pie.parodia">Sitio de parodia: la academia, los servicios, los precios y los alumnos son inventados.</p>
     </footer>
 
+    <script src="js/textos.js"></script>
+    <script src="js/idiomas.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>

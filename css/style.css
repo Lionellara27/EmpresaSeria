@@ -13,7 +13,7 @@
     --texto-claro: #94a3b8;
 
     --cyan: #00b8d9;
-    --cyan-oscuro: #0097b2;
+    --cyan-oscuro: #007a91;
     --cyan-claro: #ddf8fc;
 
     --azul: #6c8ff5;
@@ -27,7 +27,7 @@
     --rojo: #ef476f;
     --rojo-claro: #fff0f3;
 
-    --dorado: #d99b00;
+    --dorado: #946800;
     --dorado-claro: #fff8df;
 
     --sombra: 0 8px 30px rgba(30, 41, 59, 0.07);
@@ -90,13 +90,13 @@ header {
     box-shadow: 0 2px 15px rgba(30, 41, 59, 0.04);
 }
 
-#logo-container {
+.marca {
     display: flex;
     align-items: center;
     gap: 15px;
 }
 
-#logo-container img {
+.marca img {
     width: 55px;
     height: 55px;
     object-fit: cover;
@@ -888,11 +888,11 @@ form textarea {
 .btn-neon {
     display: inline-block;
 
-    background: var(--cyan);
+    background: var(--cyan-oscuro);
 
     color: var(--blanco);
 
-    border: 1px solid var(--cyan);
+    border: 1px solid var(--cyan-oscuro);
 
     padding: 12px 22px;
 
@@ -927,7 +927,7 @@ form textarea {
 .btn-enviar {
     margin-top: 25px;
 
-    background-color: var(--cyan);
+    background-color: var(--cyan-oscuro);
 
     color: var(--blanco);
 
@@ -1026,49 +1026,6 @@ footer a:hover {
         var(--cyan),
         var(--azul)
     );
-}
-
-.logos {
-    display: flex;
-
-    justify-content: center;
-
-    align-items: center;
-
-    flex-wrap: wrap;
-
-    gap: 55px;
-
-    max-width: 1200px;
-
-    margin: 0 auto;
-}
-
-.logos img {
-    height: 35px;
-
-    object-fit: contain;
-
-    filter:
-        grayscale(100%)
-        opacity(0.45);
-
-    transition: var(--transicion);
-}
-
-.logos img:hover {
-    filter:
-        grayscale(0%)
-        opacity(1)
-        drop-shadow(
-            0 5px 10px rgba(0, 184, 217, 0.20)
-        );
-
-    transform: scale(1.08);
-}
-
-.no-select {
-    user-select: none;
 }
 
 /* =========================================
@@ -1170,186 +1127,6 @@ footer a:hover {
 }
 
 /* =========================================
-   RESPONSIVE - TABLETS
-   ========================================= */
-
-@media (max-width: 900px) {
-
-    header {
-        padding: 12px 25px;
-    }
-
-    nav ul {
-        gap: 16px;
-    }
-
-    nav ul li a {
-        font-size: 0.95em;
-    }
-
-    #hero h2 {
-        font-size: 2.7em;
-    }
-
-    section h2 {
-        font-size: 2.1em;
-    }
-
-    .tira-contenedor,
-    .servicios-grid {
-        gap: 20px;
-    }
-
-    .logos {
-        gap: 35px;
-    }
-}
-
-/* =========================================
-   RESPONSIVE - CELULARES
-   ========================================= */
-
-@media (max-width: 700px) {
-
-    body {
-        padding-top: 120px;
-    }
-
-    header {
-        min-height: 120px;
-
-        padding: 10px 15px;
-
-        flex-direction: column;
-
-        gap: 8px;
-    }
-
-    #logo-container {
-        gap: 10px;
-    }
-
-    #logo-container img {
-        width: 45px;
-        height: 45px;
-    }
-
-    header h1 {
-        font-size: 1.25em;
-    }
-
-    nav ul {
-        gap: 12px;
-
-        flex-wrap: wrap;
-
-        justify-content: center;
-    }
-
-    nav ul li a {
-        font-size: 0.85em;
-    }
-
-    #hero {
-        min-height: calc(100vh - 120px);
-
-        padding: 70px 20px;
-    }
-
-    #hero h2 {
-        font-size: 2.1em;
-
-        letter-spacing: -0.8px;
-    }
-
-    #hero p {
-        font-size: 1em;
-    }
-
-    section {
-        padding: 65px 15px;
-    }
-
-    section h2 {
-        font-size: 1.9em;
-    }
-
-    .card-tira,
-    .card-mini-staff,
-    .perfil-staff,
-    .card-servicio,
-    .ficha-alumno {
-        width: 100%;
-
-        max-width: 380px;
-    }
-
-    .contacto-grid {
-        gap: 25px;
-    }
-
-    .info-contacto,
-    .formulario-container {
-        min-width: 100%;
-
-        padding: 25px;
-    }
-
-    .logos {
-        gap: 30px;
-    }
-
-    .logos img {
-        height: 28px;
-    }
-
-    .video-card {
-        padding: 20px;
-    }
-
-    .nivel-box {
-        width: 90%;
-
-        max-width: 280px;
-    }
-}
-
-/* =========================================
-   RESPONSIVE - CELULARES PEQUEÑOS
-   ========================================= */
-
-@media (max-width: 450px) {
-
-    header {
-        min-height: 130px;
-    }
-
-    body {
-        padding-top: 130px;
-    }
-
-    nav ul {
-        gap: 9px;
-    }
-
-    nav ul li a {
-        font-size: 0.78em;
-    }
-
-    #hero h2 {
-        font-size: 1.8em;
-    }
-
-    section h2 {
-        font-size: 1.65em;
-    }
-
-    .btn-neon,
-    .btn-enviar {
-        width: 100%;
-    }
-}
-/* =========================================
    BOTÓN MEDIR MI AURA
    ========================================= */
 
@@ -1357,7 +1134,7 @@ footer a:hover {
     display: inline-block;
     margin-top: 10px;
 
-    background-color: var(--cyan);
+    background-color: var(--cyan-oscuro);
     color: var(--blanco);
 
     padding: 13px 25px;
@@ -1422,9 +1199,6 @@ footer a:hover {
         gap: 20px;
     }
 
-    .logos {
-        gap: 35px;
-    }
 }
 
 
@@ -1438,75 +1212,9 @@ footer a:hover {
        ESTRUCTURA GENERAL
        ----------------------------------------- */
 
-    html,
-    body {
-        width: 100%;
-        max-width: 100%;
-        overflow-x: hidden;
-    }
-
-    body {
-        padding-top: 112px;
-    }
-
     section {
         width: 100%;
         padding: 55px 18px;
-    }
-
-
-    /* -----------------------------------------
-       HEADER
-       ----------------------------------------- */
-
-    header {
-        min-height: 112px;
-        padding: 10px 15px;
-
-        display: flex;
-        flex-direction: column;
-
-        justify-content: center;
-        align-items: center;
-
-        gap: 7px;
-    }
-
-    #logo-container {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 9px;
-    }
-
-    #logo-container img {
-        width: 42px;
-        height: 42px;
-    }
-
-    header h1 {
-        font-size: 1.15em;
-        text-align: center;
-    }
-
-    nav {
-        width: 100%;
-    }
-
-    nav ul {
-        width: 100%;
-
-        display: flex;
-        justify-content: center;
-        align-items: center;
-
-        gap: 10px 16px;
-
-        flex-wrap: wrap;
-    }
-
-    nav ul li a {
-        font-size: 0.85em;
     }
 
 
@@ -1515,7 +1223,7 @@ footer a:hover {
        ----------------------------------------- */
 
     #hero {
-        min-height: calc(100svh - 112px);
+        min-height: auto;
 
         padding: 55px 18px;
 
@@ -1581,8 +1289,7 @@ footer a:hover {
 
     .tira-contenedor,
     .servicios-grid,
-    .contacto-grid,
-    .logos {
+    .contacto-grid {
         width: 100%;
 
         display: flex;
@@ -1775,19 +1482,7 @@ footer a:hover {
         margin-bottom: 30px;
     }
 
-    .logos {
-        flex-direction: row;
 
-        justify-content: center;
-        align-items: center;
-
-        gap: 25px;
-    }
-
-    .logos img {
-        max-width: 120px;
-        height: 28px;
-    }
 
 
     /* -----------------------------------------
@@ -1832,33 +1527,8 @@ footer a:hover {
 
 @media (max-width: 450px) {
 
-    body {
-        padding-top: 108px;
-    }
-
-    header {
-        min-height: 108px;
-    }
-
-    #logo-container img {
-        width: 38px;
-        height: 38px;
-    }
-
-    header h1 {
-        font-size: 1.05em;
-    }
-
-    nav ul {
-        gap: 7px 12px;
-    }
-
-    nav ul li a {
-        font-size: 0.78em;
-    }
-
     #hero {
-        min-height: calc(100svh - 108px);
+        min-height: auto;
         padding: 45px 15px;
     }
 
@@ -1895,10 +1565,6 @@ footer a:hover {
         width: 100%;
     }
 
-    .logos img {
-        max-width: 100px;
-        height: 25px;
-    }
 }
 
 
@@ -1911,7 +1577,7 @@ footer a:hover {
     align-items: center;
     justify-content: space-between;
     gap: 40px;
-    margin-bottom: 80px; /* Separación vertical entre cada fila[cite: 1] */
+    margin-bottom: 80px; /* Separación vertical entre cada fila */
     max-width: 1000px;
     margin-left: auto;
     margin-right: auto;
@@ -1924,17 +1590,6 @@ footer a:hover {
 
 .caso-mitad {
     flex: 1;
-}
-
-.caso-mitad .ficha-alumno {
-    width: 100%; /* La tarjeta ocupa toda su mitad[cite: 1] */
-    margin: 0;
-}
-
-.caso-imagen img {
-    width: 100%;
-    border-radius: 12px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
 }
 
 /* Media Query para que en celulares vuelva a verse en una sola columna */
@@ -1984,4 +1639,357 @@ footer a:hover {
     .hero-texto {
         text-align: center;
     }
+}
+/* =========================================
+   CABECERA: MARCA, IDIOMAS Y MENÚ
+   ========================================= */
+header { gap: 20px; }
+
+.marca { text-decoration: none; }
+
+header h1 { margin: 0; line-height: 1.2; }
+
+header nav { margin-left: auto; }
+
+nav ul { margin: 0; padding: 0; }
+
+nav ul li a[aria-current="page"] { color: var(--cyan-oscuro); }
+nav ul li a[aria-current="page"]::after { width: 100%; }
+
+a:focus-visible,
+button:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
+
+.btn-menu {
+    display: none;
+    width: 44px;
+    height: 44px;
+    padding: 11px;
+    flex-direction: column;
+    justify-content: space-around;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.btn-menu span {
+    height: 3px;
+    border-radius: 3px;
+    background: var(--texto);
+}
+
+@media (max-width: 1000px) {
+    header { padding: 10px 20px; gap: 10px; }
+
+    .btn-menu { display: flex; }
+
+    header [data-idiomas] { margin-left: auto; }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        background: var(--blanco);
+        border-bottom: 1px solid var(--borde);
+        box-shadow: var(--sombra);
+    }
+
+    header nav.abierto { display: block; }
+
+    nav ul { flex-direction: column; align-items: stretch; gap: 0; }
+
+    nav ul li a { display: block; padding: 14px 20px; }
+
+    nav ul li a::after { display: none; }
+}
+
+@media (max-width: 450px) {
+    header { padding: 10px 12px; gap: 6px; }
+
+    .marca { gap: 8px; }
+
+    .marca img { width: 42px; height: 42px; }
+
+    header h1 { font-size: 1em; }
+
+    .idiomas button { width: 34px; }
+}
+
+/* =========================================
+   CARRUSEL
+   ========================================= */
+#carruselAura {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(30, 41, 59, 0.16);
+}
+
+#hero .carousel-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 335 / 380;
+    object-fit: cover;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(30, 41, 59, 0.65);
+    background-size: 55%;
+    border-radius: 50%;
+}
+
+.carousel-indicators { margin-bottom: 10px; }
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background-color: var(--texto);
+    opacity: 0.45;
+}
+
+.carousel-indicators .active { background-color: var(--cyan); opacity: 1; }
+
+/* El original tiene un borde oscuro a la derecha */
+#hero .carousel-item:first-child img { transform: scale(1.04); }
+
+.card-tira p:last-child,
+.card-mini-staff p { margin-bottom: 0; }
+
+.hero-texto h2::after { margin-left: 0; }
+
+.hero-imagen { width: 100%; }
+
+@media (min-width: 769px) {
+    #hero p { margin-left: 0; }
+}
+
+@media (max-width: 768px) {
+    .hero-texto h2::after { margin-left: auto; }
+    .hero-texto, .hero-imagen { flex: none; }
+}
+
+/* =========================================
+   MARCAS INVENTADAS
+   ========================================= */
+.logos {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0;
+    color: var(--texto-secundario);
+    font-size: 1.4em;
+}
+
+.logos .m1 { font-family: 'Courier New', monospace; font-weight: 700; }
+.logos .m2 { font-family: Georgia, serif; font-weight: 700; }
+.logos .m3 { font-weight: 300; letter-spacing: 3px; }
+.logos .m4 { font-weight: 800; font-style: italic; }
+.logos .m5 { font-family: Georgia, serif; font-style: italic; }
+.logos .m6 { font-weight: 800; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px; }
+
+/* =========================================
+   SERVICIOS: GRILLA Y PRECIO
+   ========================================= */
+.servicios-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.card-servicio { width: 100%; }
+
+.card-servicio h4 { color: var(--texto-secundario); }
+
+.precio {
+    margin-bottom: 18px;
+    padding-top: 16px;
+    border-top: 1px dashed var(--borde);
+}
+
+.precio strong {
+    display: block;
+    color: var(--texto);
+    font-size: 1.7em;
+    line-height: 1.2;
+}
+
+.nota-demo { margin-top: 30px; color: var(--texto-secundario); }
+
+.aviso-parodia { font-style: italic; }
+
+@media (min-width: 640px) { .servicios-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .servicios-grid { grid-template-columns: repeat(4, 1fr); } }
+
+button.btn-neon, .btn-enviar { font-family: inherit; font-size: 1em; }
+
+/* =========================================
+   PAGO SIMULADO
+   ========================================= */
+#pago {
+    width: min(460px, calc(100% - 24px));
+    max-height: calc(100dvh - 24px);
+    margin: auto;
+    padding: 28px;
+    overflow-y: auto;
+    border: 0;
+    border-radius: 16px;
+    color: var(--texto);
+    box-shadow: 0 30px 80px rgba(30, 41, 59, 0.35);
+}
+
+#pago::backdrop { background: rgba(30, 41, 59, 0.6); }
+
+#pago h2 { margin-bottom: 18px; font-size: 1.5em; line-height: 1.25; }
+
+.etiqueta-demo {
+    display: inline-block;
+    margin-bottom: 14px;
+    padding: 4px 12px;
+    border-radius: 6px;
+    background: var(--dorado-claro);
+    color: var(--dorado);
+    font-size: 0.85em;
+    font-weight: 700;
+}
+
+.pago-linea {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 0;
+    border: solid var(--borde);
+    border-width: 1px 0;
+}
+
+.pago-linea > strong { white-space: nowrap; font-size: 1.2em; }
+
+#pago fieldset { margin: 20px 0; border: 0; }
+
+#pago legend { margin-bottom: 8px; font-weight: 700; }
+
+#pago fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 48px;
+    margin: 0 0 8px;
+    padding: 8px 14px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#pago fieldset label:has(:checked) { border-color: var(--cyan-oscuro); background: var(--cyan-claro); }
+
+#pago input { width: 18px; height: 18px; flex: none; accent-color: var(--cyan-oscuro); }
+
+#pago .btn-neon { width: 100%; }
+
+.card-servicio .btn-neon { padding: 12px 8px; }
+
+#pago-listo:focus { outline: none; }
+
+#pago-listo .resultado { margin: 16px 0; }
+
+#pago-listo p { margin-bottom: 16px; }
+
+.btn-cerrar {
+    min-height: 44px;
+    margin-top: 8px;
+    background: none;
+    border: 0;
+    color: var(--texto-secundario);
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* =========================================
+   CASOS: FOTOS ANTES / AHORA
+   ========================================= */
+.caso-fila { align-items: center; }
+
+.caso-mitad { min-width: 0; }
+
+.caso-fila .ficha-alumno { width: auto; margin: 0; }
+
+.caso-fotos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.caso-fotos figure { position: relative; margin: 0; }
+
+.caso-fotos img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radio);
+}
+
+.caso-fotos figcaption {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    padding: 3px 12px;
+    border-radius: 6px;
+    background: rgba(15, 23, 42, 0.85);
+    color: #fff;
+    font-size: 0.85em;
+    font-weight: 700;
+}
+
+.caso-fotos .ahora figcaption { background: #ffd34d; color: #1e293b; }
+
+.caso-fila:last-child { margin-bottom: 0; }
+
+@media (max-width: 768px) {
+    .caso-fila, .caso-fila.reversa { align-items: stretch; gap: 16px; margin-bottom: 50px; }
+    .caso-fila .caso-mitad { flex: none; }
+}
+
+/* =========================================
+   CONTACTO
+   ========================================= */
+.mapa {
+    display: block;
+    width: 100%;
+    height: 250px;
+    margin-top: 15px;
+    border: 0;
+    border-radius: 8px;
+}
+
+.info-contacto { overflow-wrap: anywhere; }
+
+form [aria-invalid="true"] { border-color: var(--rojo); }
+
+.respuesta { margin-top: 16px; font-weight: 600; color: var(--cyan-oscuro); }
+
+.respuesta.error { color: #b4234a; }
+
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* =========================================
+   AJUSTES GENERALES
+   ========================================= */
+[hidden] { display: none !important; }
+
+h2, h3 { overflow-wrap: break-word; }
+
+@media (max-width: 450px) {
+    .info-contacto h3,
+    .formulario-container h3 { font-size: 1.1em; }
 }

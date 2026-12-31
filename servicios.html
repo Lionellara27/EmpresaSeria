@@ -3,135 +3,174 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Servicios de consultoría estratégica y Metodología A.U.R.A.™">
-    <title>Servicios | Academia de Aura</title>
-    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <meta name="description" content="Servicios y precios de la Academia de Aura" data-i18n-attr="content:servicios.descripcion">
+    <title data-i18n="servicios.titulo">Servicios | Academia de Aura</title>
+    <link rel="icon" href="img/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/idiomas.css">
 </head>
 <body>
 
-    <!-- Cabecera de navegación idéntica al resto del sitio[cite: 3] -->
+    <!-- Cabecera y navegación -->
     <header>
-        <div id="logo-container">
-            <!-- La etiqueta <a> envuelve la imagen y el h1 para hacerlos clickeables -->
-            <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 15px;">
-                <img src="img/logo.jpg" alt="Logo Pájaro Mamado" width="60" style="border-radius: 50%;">
-                <h1 style="color: inherit; margin: 0;">Academia de Aura</h1>
-            </a>
-        </div>
-        <nav>
+        <a href="index.html" class="marca">
+            <img src="img/logo.jpg" alt="" width="55" height="55">
+            <h1 data-i18n="marca">Academia de Aura</h1>
+        </a>
+        <nav id="menu" aria-label="Menú" data-i18n-attr="aria-label:menu">
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="equipo.html">Staff</a></li>
-                <li><a href="servicios.html">Servicios</a></li>
-                <li><a href="trabajos.html">Casos de Éxito</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="index.html" data-i18n="nav.inicio">Home</a></li>
+                <li><a href="equipo.html" data-i18n="nav.staff">Staff</a></li>
+                <li><a href="servicios.html" aria-current="page" data-i18n="nav.servicios">Servicios</a></li>
+                <li><a href="trabajos.html" data-i18n="nav.casos">Casos de Éxito</a></li>
+                <li><a href="contacto.html" data-i18n="nav.contacto">Contacto</a></li>
             </ul>
         </nav>
+        <div data-idiomas></div>
+        <button type="button" class="btn-menu" aria-label="Menú" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:menu">
+            <span></span><span></span><span></span>
+        </button>
     </header>
 
+    <main>
+    <section id="nuestros-servicios">
+        <h2 data-i18n="se.t">Metodología patentada A.U.R.A.™</h2>
+        <p class="bajada-servicios" data-i18n="se.p">Análisis Universal de Rizz y Actitud. Soluciones estratégicas para desarrollar tu presencia y llevar tu aura al siguiente nivel.</p>
 
-    <section id="nuestros-servicios" style="margin-top: 100px;">
-        <h2>Metodología patentada A.U.R.A.™</h2>
-        <p class="bajada-servicios">Análisis Universal de Rizz y Actitud. Soluciones estratégicas para desarrollar tu presencia y llevar tu aura al siguiente nivel.</p>
-        
         <div class="servicios-grid">
-            <!-- Servicio 1[cite: 4] -->
             <article class="card-servicio">
-                <h3>🗿 01 — Aura Boost</h3>
-                <h4>Programa intensivo de desarrollo de presencia</h4>
-                <p>Para personas que sienten que entran a una habitación y el ambiente sigue exactamente igual.</p>
+                <h3>🗿 01 — <span data-i18n="s1.n">Aura Boost</span></h3>
+                <h4 data-i18n="s1.b">Programa intensivo de desarrollo de presencia</h4>
+                <p data-i18n="s1.p">Para personas que sienten que entran a una habitación y el ambiente sigue exactamente igual.</p>
                 <ul>
-                    <li>Desarrollo de presencia</li>
-                    <li>Lenguaje corporal y postura</li>
-                    <li>Contacto visual</li>
+                    <li data-i18n="s1.l1">Desarrollo de presencia</li>
+                    <li data-i18n="s1.l2">Lenguaje corporal y postura</li>
+                    <li data-i18n="s1.l3">Contacto visual</li>
                 </ul>
-                <p class="resultado"><strong>Resultado:</strong> +50 Aura promedio</p>
-                <a href="contacto.html" class="btn-neon">Farmear mi Aura →</a>
+                <p class="resultado"><strong data-i18n="s1.r1">Resultado:</strong> <span data-i18n="s1.r2">+50 Aura promedio</span></p>
+                <p class="precio"><strong data-precio="25000">$ 25.000</strong> <span data-i18n="s1.d">4 clases grupales</span></p>
+                <button type="button" class="btn-neon" data-servicio="s1" data-monto="25000" data-i18n="s1.boton">Farmear mi Aura →</button>
             </article>
 
-            <!-- Servicio 2[cite: 4] -->
             <article class="card-servicio">
-                <h3>😎 02 — Rizz Consulting</h3>
-                <h4>Consultoría estratégica de comunicación</h4>
-                <p>Analizamos tu capacidad para iniciar, mantener y cerrar conversaciones sin caer en el clásico "jajaja sí".</p>
+                <h3>😎 02 — <span data-i18n="s2.n">Rizz Consulting</span></h3>
+                <h4 data-i18n="s2.b">Consultoría estratégica de comunicación</h4>
+                <p data-i18n="s2.p">Analizamos tu capacidad para iniciar, mantener y cerrar conversaciones sin caer en el clásico "jajaja sí".</p>
                 <ul>
-                    <li>Técnicas de conversación</li>
-                    <li>Manejo de silencios</li>
-                    <li>Storytelling y Rizz avanzado</li>
+                    <li data-i18n="s2.l1">Técnicas de conversación</li>
+                    <li data-i18n="s2.l2">Manejo de silencios</li>
+                    <li data-i18n="s2.l3">Storytelling y Rizz avanzado</li>
                 </ul>
-                <p class="resultado"><strong>Nivel:</strong> NPC → Rizzler</p>
-                <a href="contacto.html" class="btn-neon">Quiero Rizz →</a>
+                <p class="resultado"><strong data-i18n="s2.r1">Nivel:</strong> <span data-i18n="s2.r2">NPC → Rizzler</span></p>
+                <p class="precio"><strong data-precio="32000">$ 32.000</strong> <span data-i18n="s2.d">3 sesiones individuales</span></p>
+                <button type="button" class="btn-neon" data-servicio="s2" data-monto="32000" data-i18n="s2.boton">Quiero Rizz →</button>
             </article>
 
-            <!-- Servicio 3[cite: 4] -->
             <article class="card-servicio">
-                <h3>🐺 03 — Sigma Strategy</h3>
-                <h4>Optimización integral de identidad</h4>
-                <p>Para quienes buscan construir una personalidad tan sólida que no necesiten explicar quiénes son.</p>
+                <h3>🐺 03 — <span data-i18n="s3.n">Sigma Strategy</span></h3>
+                <h4 data-i18n="s3.b">Optimización integral de identidad</h4>
+                <p data-i18n="s3.p">Para quienes buscan construir una personalidad tan sólida que no necesiten explicar quiénes son.</p>
                 <ul>
-                    <li>Identidad personal</li>
-                    <li>Presencia en redes</li>
-                    <li>Estrategia de interacción social</li>
+                    <li data-i18n="s3.l1">Identidad personal</li>
+                    <li data-i18n="s3.l2">Presencia en redes</li>
+                    <li data-i18n="s3.l3">Estrategia de interacción social</li>
                 </ul>
-                <p class="resultado"><strong>Objetivo:</strong> Main Character</p>
-                <a href="contacto.html" class="btn-neon">Optimizar mi Aura →</a>
+                <p class="resultado"><strong data-i18n="s3.r1">Objetivo:</strong> <span data-i18n="s3.r2">Main Character</span></p>
+                <p class="precio"><strong data-precio="48000">$ 48.000</strong> <span data-i18n="s3.d">6 sesiones, sin saludar</span></p>
+                <button type="button" class="btn-neon" data-servicio="s3" data-monto="48000" data-i18n="s3.boton">Optimizar mi Aura →</button>
             </article>
 
-            <!-- Servicio 4 -->
-            <article class="card-servicio destacada">
-                <h3>📱 04 — Social Media Aura™</h3>
-                <h4>Auditoría de presencia digital</h4>
-                <p>Porque hoy no alcanza con tener aura en la vida real. También hay que tenerla en Instagram.</p>
+            <article class="card-servicio">
+                <h3>📱 04 — <span data-i18n="s4.n">Social Media Aura™</span></h3>
+                <h4 data-i18n="s4.b">Auditoría de presencia digital</h4>
+                <p data-i18n="s4.p">Porque hoy no alcanza con tener aura en la vida real. También hay que tenerla en Instagram.</p>
                 <ul>
-                    <li>Nivel de NPC en comentarios</li>
-                    <li>Cantidad de emojis utilizados</li>
-                    <li>Ratio de "visto" / "respuesta"</li>
+                    <li data-i18n="s4.l1">Nivel de NPC en comentarios</li>
+                    <li data-i18n="s4.l2">Cantidad de emojis utilizados</li>
+                    <li data-i18n="s4.l3">Ratio de "visto" / "respuesta"</li>
                 </ul>
-                <p class="resultado digital"><strong>AURA DIGITAL: 87/100</strong></p>
-                <a href="contacto.html" class="btn-neon especial">Auditar mi Instagram →</a>
+                <p class="resultado"><strong data-i18n="s4.r1">AURA DIGITAL:</strong> <span data-i18n="s4.r2">87/100</span></p>
+                <p class="precio"><strong data-precio="18000">$ 18.000</strong> <span data-i18n="s4.d">1 informe con capturas</span></p>
+                <button type="button" class="btn-neon" data-servicio="s4" data-monto="18000" data-i18n="s4.boton">Auditar mi Instagram →</button>
             </article>
         </div>
+        <p class="nota-demo" data-i18n="se.demo">Precios en pesos argentinos y de ejemplo. El pago es una simulación: no se cobra nada.</p>
     </section>
 
-    <!-- Sección Especial: Elegí tu nivel[cite: 3] -->
     <section id="niveles-aura">
-        <h2>¿En qué nivel está tu Aura?</h2>
+        <h2 data-i18n="niv.t">¿En qué nivel está tu Aura?</h2>
         <div class="escalera-niveles">
             <div class="nivel-box npc">
-                <h4>NPC</h4>
-                <span>0–20 Aura</span>
+                <h4><span data-i18n="niv.1">NPC</span></h4>
+                <span>0–20 <span data-i18n="aura">Aura</span></span>
             </div>
-            <div class="flecha">↓</div>
+            <div class="flecha" aria-hidden="true">↓</div>
             <div class="nivel-box promesa">
-                <h4>PROMESA</h4>
-                <span>21–50 Aura</span>
+                <h4><span data-i18n="niv.2">PROMESA</span></h4>
+                <span>21–50 <span data-i18n="aura">Aura</span></span>
             </div>
-            <div class="flecha">↓</div>
+            <div class="flecha" aria-hidden="true">↓</div>
             <div class="nivel-box rizzler">
-                <h4>RIZZLER</h4>
-                <span>51–80 Aura</span>
+                <h4><span data-i18n="niv.3">RIZZLER</span></h4>
+                <span>51–80 <span data-i18n="aura">Aura</span></span>
             </div>
-            <div class="flecha">↓</div>
+            <div class="flecha" aria-hidden="true">↓</div>
             <div class="nivel-box main-character">
-                <h4>MAIN CHARACTER</h4>
-                <span>81–99 Aura</span>
+                <h4><span data-i18n="niv.4">MAIN CHARACTER</span></h4>
+                <span>81–99 <span data-i18n="aura">Aura</span></span>
             </div>
-            <div class="flecha">↓</div>
+            <div class="flecha" aria-hidden="true">↓</div>
             <div class="nivel-box chad">
-                <h4>🗿 CHAD</h4>
-                <span>100+ Aura</span>
+                <h4>🗿 <span data-i18n="niv.5">CHAD</span></h4>
+                <span>100+ <span data-i18n="aura">Aura</span></span>
             </div>
         </div>
-        
         <div class="diagnostico-cta">
-            <p>¿No sabés cuál es tu nivel? Realizá nuestro diagnóstico gratuito.</p>
-            <a href="contacto.html" class="btn-medir">[ MEDIR MI AURA ]</a>
+            <p data-i18n="niv.p">¿No sabés cuál es tu nivel? Realizá nuestro diagnóstico gratuito.</p>
+            <a href="contacto.html" class="btn-medir" data-i18n="niv.boton">MEDIR MI AURA</a>
         </div>
     </section>
+    </main>
 
+    <!-- Pie de página -->
     <footer>
-        <p>&copy; 2026 Academia de Aura. Todos los derechos reservados.</p>
+        <p data-i18n="pie.derechos">© 2026 Academia de Aura. Todos los derechos reservados.</p>
+        <p><span data-i18n="pie.contacto">Contacto:</span> farmear@academiadeaura.example | <span data-i18n="pie.sede">Sede central: Gimnasio del Pájaro</span></p>
+        <p class="aviso-parodia" data-i18n="pie.parodia">Sitio de parodia: la academia, los servicios, los precios y los alumnos son inventados.</p>
     </footer>
 
+    <!-- Pago simulado -->
+    <dialog id="pago" aria-labelledby="pago-titulo">
+        <p class="etiqueta-demo" data-i18n="pago.demo">DEMO · no se cobra nada</p>
+
+        <form id="pago-form">
+            <h2 id="pago-titulo" data-i18n="pago.t">Resumen de tu compra</h2>
+            <div class="pago-linea">
+                <span><strong data-pago="servicio"></strong><br><small data-pago="detalle"></small></span>
+                <strong data-pago="monto"></strong>
+            </div>
+            <fieldset>
+                <legend data-i18n="pago.como">¿Cómo querés pagar?</legend>
+                <label><input type="radio" name="medio" value="pago.m1" checked> <span data-i18n="pago.m1">Billetera virtual</span></label>
+                <label><input type="radio" name="medio" value="pago.m2"> <span data-i18n="pago.m2">Transferencia</span></label>
+                <label><input type="radio" name="medio" value="pago.m3"> <span data-i18n="pago.m3">Tarjeta, mirándola fijo a los ojos</span></label>
+            </fieldset>
+            <button type="submit" class="btn-neon" data-i18n="pago.boton">Simular pago</button>
+            <button type="button" class="btn-cerrar" data-cerrar data-i18n="pago.cancelar">Cancelar</button>
+        </form>
+
+        <div id="pago-listo" tabindex="-1" hidden>
+            <h2 data-i18n="pago.ok">¡Aura acreditada! 🗿</h2>
+            <p data-pago="resumen"></p>
+            <p class="resultado" data-pago="codigo"></p>
+            <p data-i18n="pago.aviso">Es una simulación: no se hizo ningún cobro y este código no es un comprobante.</p>
+            <button type="button" class="btn-neon" data-cerrar data-i18n="pago.cerrar">Volver a los servicios</button>
+        </div>
+    </dialog>
+
+    <script src="js/textos.js"></script>
+    <script src="js/idiomas.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/pago.js"></script>
 </body>
 </html>

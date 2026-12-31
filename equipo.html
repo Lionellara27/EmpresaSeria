@@ -3,71 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Conocé al staff de la Academia de Aura">
-    <title>Staff | Academia de Aura</title>
-    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <meta name="description" content="Conocé al staff de la Academia de Aura" data-i18n-attr="content:equipo.descripcion">
+    <title data-i18n="equipo.titulo">Staff | Academia de Aura</title>
+    <link rel="icon" href="img/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/idiomas.css">
 </head>
 <body>
 
-    <!-- La cabecera y navegación se mantienen iguales al Home -->
+    <!-- Cabecera y navegación -->
     <header>
-        <div id="logo-container">
-            <!-- La etiqueta <a> envuelve la imagen y el h1 para hacerlos clickeables -->
-            <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 15px;">
-                <img src="img/logo.jpg" alt="Logo Pájaro Mamado" width="60" style="border-radius: 50%;">
-                <h1 style="color: inherit; margin: 0;">Academia de Aura</h1>
-            </a>
-        </div>
-        <nav>
+        <a href="index.html" class="marca">
+            <img src="img/logo.jpg" alt="" width="55" height="55">
+            <h1 data-i18n="marca">Academia de Aura</h1>
+        </a>
+        <nav id="menu" aria-label="Menú" data-i18n-attr="aria-label:menu">
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="equipo.html">Staff</a></li>
-                <li><a href="servicios.html">Servicios</a></li>
-                <li><a href="trabajos.html">Casos de Éxito</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="index.html" data-i18n="nav.inicio">Home</a></li>
+                <li><a href="equipo.html" aria-current="page" data-i18n="nav.staff">Staff</a></li>
+                <li><a href="servicios.html" data-i18n="nav.servicios">Servicios</a></li>
+                <li><a href="trabajos.html" data-i18n="nav.casos">Casos de Éxito</a></li>
+                <li><a href="contacto.html" data-i18n="nav.contacto">Contacto</a></li>
             </ul>
         </nav>
+        <div data-idiomas></div>
+        <button type="button" class="btn-menu" aria-label="Menú" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:menu">
+            <span></span><span></span><span></span>
+        </button>
     </header>
 
-    <!-- Descripción completa de la empresa[cite: 1] -->
-    <section id="descripcion-empresa" style="margin-top: 100px;">
-        <h2>Nuestra Academia</h2>
-        <p>Fundada bajo la filosofía del AURA, nuestra institución es pionera en el arte de maximizar la presencia. Entrenamos a nuestros alumnos para que dominen cualquier espacio físico o digital sin decir una sola palabra, aplicando las tácticas más avanzadas de farmeo de aura.</p>
+    <main>
+    <section id="descripcion-empresa">
+        <h2 data-i18n="eq.t">Nuestra Academia</h2>
+        <p data-i18n="eq.p">Fundada bajo la filosofía del AURA, nuestra institución es pionera en el arte de maximizar la presencia. Entrenamos a nuestros alumnos para que dominen cualquier espacio físico o digital sin decir una sola palabra, aplicando las tácticas más avanzadas de farmeo de aura.</p>
     </section>
 
-    <!-- Perfiles de cada uno de los integrantes del equipo (mínimo 3)[cite: 1] -->
     <section id="staff-grid">
-        <h2>Nuestro Equipo de Élite</h2>
+        <h2 data-i18n="eq.elite">Nuestro Equipo de Élite</h2>
         <div class="tira-contenedor">
-            
             <article class="perfil-staff">
-                <img src="img/logo.jpg" alt="Pájaro Mamado" width="150">
-                <h3>El Pájaro</h3>
-                <p><strong>CEO & Head Coach de Presencia</strong></p>
-                <p>Fundador del movimiento. Su mirada puede intimidar a un espejo. Especialista en la postura "y si no quiero q".</p>
+                <img src="img/logo.jpg" alt="El Pájaro" width="150" height="150" data-i18n-attr="alt:staff.1.n">
+                <h3 data-i18n="staff.1.n">El Pájaro</h3>
+                <p><strong data-i18n="staff.1.r">CEO y Head Coach de Presencia</strong></p>
+                <p data-i18n="staff.1.p">Fundador del movimiento. Su mirada puede intimidar a un espejo. Especialista en la postura "y si no quiero q".</p>
             </article>
-
             <article class="perfil-staff">
-                <img src="img/chad.jpg" alt="Chad Martínez" width="150">
-                <h3>Chad Martínez</h3>
-                <p><strong>Profesor Titular de Rizz</strong></p>
-                <p>Poseedor de un aura nivel 9000. Te enseña a sostener contacto visual hasta que el otro parpadee primero y pida perdón.</p>
+                <img src="img/chad.jpg" alt="Chad Martínez" width="150" height="150" data-i18n-attr="alt:staff.2.n">
+                <h3 data-i18n="staff.2.n">Chad Martínez</h3>
+                <p><strong data-i18n="staff.2.r">Profesor Titular de Rizz</strong></p>
+                <p data-i18n="staff.2.p">Poseedor de un aura nivel 9000. Te enseña a sostener contacto visual hasta que el otro parpadee primero y pida perdón.</p>
             </article>
-
             <article class="perfil-staff">
-                <img src="img/sigma.jpg" alt="Sigma López" width="150">
-                <h3>Sigma López</h3>
-                <p><strong>Estratega de Lenguaje Corporal</strong></p>
-                <p>Analista de microexpresiones. Su clase magna consiste en enseñar a clavar el visto en WhatsApp con total elegancia táctica.</p>
+                <img src="img/sigma.jpg" alt="Sigma López" width="150" height="150" data-i18n-attr="alt:staff.3.n">
+                <h3 data-i18n="staff.3.n">Sigma López</h3>
+                <p><strong data-i18n="staff.3.r">Estratega de Lenguaje Corporal</strong></p>
+                <p data-i18n="staff.3.p">Analista de microexpresiones. Su clase magna consiste en enseñar a clavar el visto en WhatsApp con total elegancia táctica.</p>
             </article>
-
         </div>
     </section>
+    </main>
 
+    <!-- Pie de página -->
     <footer>
-        <p>&copy; 2026 Academia de Aura. Todos los derechos reservados.</p>
-        <p>Contacto: farmear@aura.com | Sede central: Gimnasio del Pájaro</p>
+        <p data-i18n="pie.derechos">© 2026 Academia de Aura. Todos los derechos reservados.</p>
+        <p><span data-i18n="pie.contacto">Contacto:</span> farmear@academiadeaura.example | <span data-i18n="pie.sede">Sede central: Gimnasio del Pájaro</span></p>
+        <p class="aviso-parodia" data-i18n="pie.parodia">Sitio de parodia: la academia, los servicios, los precios y los alumnos son inventados.</p>
     </footer>
 
+    <script src="js/textos.js"></script>
+    <script src="js/idiomas.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>

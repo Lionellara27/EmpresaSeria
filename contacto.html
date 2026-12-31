@@ -3,83 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contactá a la Academia de Aura y empezá tu entrenamiento">
-    <title>Contacto | Academia de Aura</title>
-    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <meta name="description" content="Contactá a la Academia de Aura y empezá tu entrenamiento" data-i18n-attr="content:contacto.descripcion">
+    <title data-i18n="contacto.titulo">Contacto | Academia de Aura</title>
+    <link rel="icon" href="img/logo.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/idiomas.css">
 </head>
 <body>
 
-    <!-- Cabecera y Navegación -->
+    <!-- Cabecera y navegación -->
     <header>
-        <div id="logo-container">
-            <!-- La etiqueta <a> envuelve la imagen y el h1 para hacerlos clickeables -->
-            <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 15px;">
-                <img src="img/logo.jpg" alt="Logo Pájaro Mamado" width="60" style="border-radius: 50%;">
-                <h1 style="color: inherit; margin: 0;">Academia de Aura</h1>
-            </a>
-        </div>
-        <nav>
+        <a href="index.html" class="marca">
+            <img src="img/logo.jpg" alt="" width="55" height="55">
+            <h1 data-i18n="marca">Academia de Aura</h1>
+        </a>
+        <nav id="menu" aria-label="Menú" data-i18n-attr="aria-label:menu">
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="equipo.html">Staff</a></li>
-                <li><a href="servicios.html">Servicios</a></li>
-                <li><a href="trabajos.html">Casos de Éxito</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="index.html" data-i18n="nav.inicio">Home</a></li>
+                <li><a href="equipo.html" data-i18n="nav.staff">Staff</a></li>
+                <li><a href="servicios.html" data-i18n="nav.servicios">Servicios</a></li>
+                <li><a href="trabajos.html" data-i18n="nav.casos">Casos de Éxito</a></li>
+                <li><a href="contacto.html" aria-current="page" data-i18n="nav.contacto">Contacto</a></li>
             </ul>
         </nav>
+        <div data-idiomas></div>
+        <button type="button" class="btn-menu" aria-label="Menú" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:menu">
+            <span></span><span></span><span></span>
+        </button>
     </header>
 
-    <!-- Contenedor Principal de Contacto -->
-    <section id="seccion-contacto" style="margin-top: 100px;">
-        <h2>Iniciá tu Transformación</h2>
-        
+    <main>
+    <section id="seccion-contacto">
+        <h2 data-i18n="co.t">Iniciá tu Transformación</h2>
+
         <div class="contacto-grid">
-            <!-- Datos de la empresa y Mapa[cite: 3] -->
             <article class="info-contacto">
-                <h3>Sede Central: El Nido del Pájaro</h3>
-                <p><strong>Dirección:</strong> Campus Universidad Nacional de Río Negro, Viedma.</p>
-                <p><strong>Horarios:</strong> Lunes a Viernes, 9:00 AM - 6:00 PM</p>
-                <p><strong>Teléfono:</strong> +54 9 11 1234-5678</p>
-                <p><strong>Mail:</strong> farmear@aura.com</p>
-                
+                <h3 data-i18n="co.sede">Sede Central: El Nido del Pájaro</h3>
+                <p><strong data-i18n="co.dir">Dirección:</strong> <span data-i18n="co.dir.v">Campus Universidad Nacional de Río Negro, Viedma.</span></p>
+                <p><strong data-i18n="co.hor">Horarios:</strong> <span data-i18n="co.hor.v">Lunes a Viernes, 9:00 a 18:00</span></p>
+                <p><strong data-i18n="co.tel">Teléfono:</strong> +54 9 11 1234-5678</p>
+                <p><strong data-i18n="co.mail">Mail:</strong> farmear@academiadeaura.example</p>
+
                 <div class="redes-sociales">
-                    <p><strong>Seguinos para más Rizz:</strong></p>
-                    <a href="#">Instagram</a> | <a href="#">TikTok</a> | <a href="#">Twitter</a>
+                    <p><strong data-i18n="co.redes">Seguinos para más Rizz:</strong> <span data-i18n="co.redes.v">nuestras redes están en modo sigma. No publicamos nada y todos preguntan por qué.</span></p>
                 </div>
 
-                <!-- El mapa de Google que me pasaste -->
-                <div class="mapa-container">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12075.999205377504!2d-62.99236394456939!3d-40.82796803101697!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95f69850cc84da3f%3A0x93d53c532ad370b3!2sCampus%20Universidad%20Nacional%20de%20R%C3%ADo%20Negro!5e0!3m2!1ses!2sar!4v1788063198035!5m2!1ses!2sar" width="100%" height="250" style="border:0; border-radius: 8px; margin-top: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                </div>
+                <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12075.999205377504!2d-62.99236394456939!3d-40.82796803101697!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95f69850cc84da3f%3A0x93d53c532ad370b3!2sCampus%20Universidad%20Nacional%20de%20R%C3%ADo%20Negro!5e0!3m2!1ses!2sar!4v1788063198035!5m2!1ses!2sar" title="Mapa de la sede" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" data-i18n-attr="title:co.mapa"></iframe>
             </article>
 
-            <!-- Formulario de Contacto obligatorio[cite: 3] -->
             <article class="formulario-container">
-                <h3>Formulario de Admisión</h3>
-                <form action="#" method="POST">
-                    <label for="nombre">Nombre y Apellido (o apodo NPC):</label>
-                    <input type="text" id="nombre" name="nombre" required>
+                <h3 data-i18n="co.form">Formulario de Admisión</h3>
+                <form id="admision" novalidate>
+                    <label for="nombre" data-i18n="co.f1">Nombre y Apellido (o apodo NPC):</label>
+                    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
 
-                    <label for="email">Correo Electrónico:</label>
-                    <!-- Input type email introducido en HTML5[cite: 2] -->
-                    <input type="email" id="email" name="email" required>
+                    <label for="email" data-i18n="co.f2">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
 
-                    <label for="telefono">Teléfono (WhatsApp):</label>
-                    <!-- Input type tel introducido en HTML5[cite: 2] -->
-                    <input type="tel" id="telefono" name="telefono">
+                    <label for="telefono" data-i18n="co.f3">Teléfono (opcional):</label>
+                    <input type="tel" id="telefono" name="telefono" autocomplete="tel">
 
-                    <label for="mensaje">¿Por qué necesitás farmear aura?</label>
+                    <label for="mensaje" data-i18n="co.f4">¿Por qué necesitás farmear aura?</label>
                     <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
 
-                    <button type="submit" class="btn-enviar">Solicitar Evaluación</button>
+                    <button type="submit" class="btn-enviar" data-i18n="co.boton">Solicitar Evaluación</button>
+                    <p id="respuesta" class="respuesta" role="status"></p>
                 </form>
             </article>
         </div>
     </section>
+    </main>
 
+    <!-- Pie de página -->
     <footer>
-        <p>&copy; 2026 Academia de Aura. Todos los derechos reservados.</p>
+        <p data-i18n="pie.derechos">© 2026 Academia de Aura. Todos los derechos reservados.</p>
+        <p><span data-i18n="pie.contacto">Contacto:</span> farmear@academiadeaura.example | <span data-i18n="pie.sede">Sede central: Gimnasio del Pájaro</span></p>
+        <p class="aviso-parodia" data-i18n="pie.parodia">Sitio de parodia: la academia, los servicios, los precios y los alumnos son inventados.</p>
     </footer>
 
+    <script src="js/textos.js"></script>
+    <script src="js/idiomas.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
