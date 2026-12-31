@@ -159,11 +159,16 @@
             <button type="button" class="btn-cerrar" data-cerrar data-i18n="pago.cancelar">Cancelar</button>
         </form>
 
+        <div id="pago-proceso" tabindex="-1" hidden>
+            <div class="pago-barra"><span></span></div>
+            <p data-pago="paso" role="status"></p>
+        </div>
+
         <div id="pago-listo" tabindex="-1" hidden>
-            <h2 data-i18n="pago.ok">¡Aura acreditada! 🗿</h2>
+            <h2 data-i18n="pago.ok">¡Casi te cobramos! 🗿</h2>
             <p data-pago="resumen"></p>
             <p class="resultado" data-pago="codigo"></p>
-            <p data-i18n="pago.aviso">Es una simulación: no se hizo ningún cobro y este código no es un comprobante.</p>
+            <p data-i18n="pago.aviso">Tu aura se acreditó y tu plata sigue donde estaba. Es una demo: no se hizo ningún cobro y este código no es un comprobante.</p>
             <button type="button" class="btn-neon" data-cerrar data-i18n="pago.cerrar">Volver a los servicios</button>
         </div>
     </dialog>

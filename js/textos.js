@@ -2,6 +2,9 @@
 // acá sólo van en español los mensajes que se muestran desde JavaScript.
 window.TEXTOS = {
     es: {
+        'pago.p1': 'Conectando con el banco…',
+        'pago.p2': 'Midiendo el aura de tu billetera…',
+        'pago.p3': 'A punto de cobrarte {monto}…',
         'co.vacio': '⚠️ ¡Error de Aura! Un verdadero Main Character no deja campos vacíos.',
         'co.emailmal': '⚠️ Ese correo tiene menos aura que un NPC. Revisalo.',
         'co.ok': '✅ Listo, {nombre}. Tu nivel de NPC está en evaluación. (Es una demo: no se envió ningún dato.)'
@@ -140,8 +143,11 @@ window.TEXTOS = {
         'pago.m3': 'Card, while staring it down',
         'pago.boton': 'Simulate payment',
         'pago.cancelar': 'Cancel',
-        'pago.ok': 'Aura credited! 🗿',
-        'pago.aviso': 'This is a simulation: nothing was charged and this code is not a receipt.',
+        'pago.p1': 'Connecting to the bank…',
+        'pago.p2': "Measuring your wallet's aura…",
+        'pago.p3': 'About to charge you {monto}…',
+        'pago.ok': 'We almost charged you! 🗿',
+        'pago.aviso': 'Your aura was credited and your money is right where you left it. This is a demo: nothing was charged and this code is not a receipt.',
         'pago.cerrar': 'Back to services',
 
         'trabajos.titulo': 'Success Stories | Aura Academy',
@@ -186,7 +192,7 @@ window.TEXTOS = {
         'co.t': 'Start Your Transformation',
         'co.sede': "Headquarters: The Bird's Nest",
         'co.dir': 'Address:',
-        'co.dir.v': 'National University of Río Negro campus, Viedma, Argentina.',
+        'co.dir.v': 'The Obelisk, 9 de Julio Ave. and Corrientes Ave., Buenos Aires, Argentina.',
         'co.hor': 'Hours:',
         'co.hor.v': 'Monday to Friday, 9 AM to 6 PM',
         'co.tel': 'Phone:',
@@ -338,8 +344,11 @@ window.TEXTOS = {
         'pago.m3': 'Карта, глядя ей прямо в глаза',
         'pago.boton': 'Симулировать оплату',
         'pago.cancelar': 'Отмена',
-        'pago.ok': 'Аура начислена! 🗿',
-        'pago.aviso': 'Это симуляция: деньги не списаны, а этот код не является чеком.',
+        'pago.p1': 'Соединяемся с банком…',
+        'pago.p2': 'Измеряем ауру твоего кошелька…',
+        'pago.p3': 'Вот-вот спишем {monto}…',
+        'pago.ok': 'Мы почти списали деньги! 🗿',
+        'pago.aviso': 'Аура начислена, а деньги остались на месте. Это демо: ничего не списано, а этот код не является чеком.',
         'pago.cerrar': 'Вернуться к услугам',
 
         'trabajos.titulo': 'Истории успеха | Академия Ауры',
@@ -384,7 +393,7 @@ window.TEXTOS = {
         'co.t': 'Начни своё преображение',
         'co.sede': 'Штаб-квартира: Гнездо Птица',
         'co.dir': 'Адрес:',
-        'co.dir.v': 'Кампус Национального университета Рио-Негро, Вьедма, Аргентина.',
+        'co.dir.v': 'Обелиск, проспекты 9 июля и Корриентес, Буэнос-Айрес, Аргентина.',
         'co.hor': 'Часы работы:',
         'co.hor.v': 'Понедельник–пятница, 9:00–18:00',
         'co.tel': 'Телефон:',

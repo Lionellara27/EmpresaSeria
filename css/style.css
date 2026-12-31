@@ -1656,6 +1656,18 @@ nav ul { margin: 0; padding: 0; }
 nav ul li a[aria-current="page"] { color: var(--cyan-oscuro); }
 nav ul li a[aria-current="page"]::after { width: 100%; }
 
+/* Banderas: pastilla flotante debajo de la cabecera */
+header .idiomas {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 20px;
+    padding: 0 8px;
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 30px;
+    box-shadow: 0 8px 24px rgba(30, 41, 59, 0.16);
+}
+
 a:focus-visible,
 button:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
 
@@ -1682,11 +1694,12 @@ button:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
 
     .btn-menu { display: flex; }
 
-    header [data-idiomas] { margin-left: auto; }
+    .btn-menu { margin-left: auto; }
 
     header nav {
         display: none;
         position: absolute;
+        z-index: 2; /* el menú abierto tapa las banderas */
         top: 100%;
         left: 0;
         width: 100%;
@@ -1713,8 +1726,6 @@ button:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
     .marca img { width: 42px; height: 42px; }
 
     header h1 { font-size: 1em; }
-
-    .idiomas button { width: 34px; }
 }
 
 /* =========================================
@@ -1900,6 +1911,27 @@ button.btn-neon, .btn-enviar { font-family: inherit; font-size: 1em; }
 
 .card-servicio .btn-neon { padding: 12px 8px; }
 
+#pago-proceso { padding: 30px 0; text-align: center; }
+
+.pago-barra {
+    height: 8px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: var(--borde);
+}
+
+.pago-barra span {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--cyan-oscuro);
+    transform: scaleX(var(--avance, 0));
+    transform-origin: left;
+    transition: transform 0.9s ease;
+}
+
+#pago-proceso:focus,
 #pago-listo:focus { outline: none; }
 
 #pago-listo .resultado { margin: 16px 0; }
@@ -1992,4 +2024,12 @@ h2, h3 { overflow-wrap: break-word; }
 @media (max-width: 450px) {
     .info-contacto h3,
     .formulario-container h3 { font-size: 1.1em; }
+}
+
+/* Lugar para las banderas flotantes al principio de cada página */
+@media (max-width: 700px) {
+    header .idiomas { top: calc(100% + 8px); right: 12px; }
+
+    main > section:first-child,
+    #hero { padding-top: 70px; }
 }

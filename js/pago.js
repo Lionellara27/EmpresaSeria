@@ -1,10 +1,15 @@
 // Pago simulado: no pide datos de tarjeta, no envía nada y no cobra.
 const pago = document.getElementById('pago');
 const pagoForm = document.getElementById('pago-form');
+const pagoProceso = document.getElementById('pago-proceso');
 const pagoListo = document.getElementById('pago-listo');
 const parte = nombre => pago.querySelector(`[data-pago="${nombre}"]`);
 
-let compra = null; // { servicio, monto, medio, codigo }
+const PASOS = 3;
+const DURACION_PASO = 1100; // milisegundos
+
+let compra = null; // { servicio, monto, medio, paso, codigo }
+let espera = null;
 
 function precio(monto) {
     const region = { es: 'es-AR', en: 'en-US', ru: 'ru-RU' }[Idioma.actual];
@@ -28,7 +33,12 @@ function dibujar() {
         parte('resumen').textContent = `${servicio} · ${precio(compra.monto)} · ${Idioma.t(compra.medio)}`;
         parte('codigo').textContent = compra.codigo;
     }
-    pagoForm.hidden = Boolean(compra.codigo);
+    if (compra.paso) {
+        parte('paso').textContent = Idioma.t('pago.p' + compra.paso, { monto: precio(compra.monto) });
+        pagoProceso.style.setProperty('--avance', compra.paso / PASOS);
+    }
+    pagoForm.hidden = Boolean(compra.paso || compra.codigo);
+    pagoProceso.hidden = !compra.paso || Boolean(compra.codigo);
     pagoListo.hidden = !compra.codigo;
 }
 
@@ -44,10 +54,26 @@ document.querySelectorAll('[data-servicio]').forEach(boton => {
 pagoForm.addEventListener('submit', e => {
     e.preventDefault();
     compra.medio = pagoForm.elements.medio.value;
-    compra.codigo = 'DEMO-' + Math.floor(1000 + Math.random() * 9000);
-    dibujar();
-    pagoListo.focus();
+    compra.paso = 0;
+    avanzar();
+    pagoProceso.focus();
 });
+
+// Muestra los pasos uno por uno y termina en el resultado
+function avanzar() {
+    if (compra.paso < PASOS) {
+        compra.paso++;
+        espera = setTimeout(avanzar, DURACION_PASO);
+        dibujar();
+    } else {
+        compra.codigo = 'DEMO-' + Math.floor(1000 + Math.random() * 9000);
+        dibujar();
+        pagoListo.focus();
+    }
+}
+
+// Si se cierra a mitad de camino, se corta la simulación
+pago.addEventListener('close', () => clearTimeout(espera));
 
 pago.addEventListener('click', e => {
     if (e.target === pago || e.target.closest('[data-cerrar]')) pago.close();
